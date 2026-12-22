@@ -17,7 +17,7 @@ Shifted keys follow standard US Dvorak (`" < > ? + { } _ :` and capitals). The n
 
 ## Install
 
-You need BYOK firmware 1.3 or later.
+You need BYOK firmware 1.3 or later. The BYOK [layouts page](https://byok.io/hub/toolbox/layouts) explains how to add a layout file to the card.
 
 1. Copy [`Layouts/dvorak.lua`](Layouts/dvorak.lua) into the `Layouts` folder at the top of the BYOK's card.
 2. On the BYOK, open Settings → Keyboard → Layout and choose **US Dvorak**.
